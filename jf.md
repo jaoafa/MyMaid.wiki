@@ -14,3 +14,6 @@ jao afaと発言します。
 |Player(Limited)|Player(Default)|Player(Regular)|Player(Admin)|Command Block|Console|RCon|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |○|○|○|○|×|×|×|
+
+## 対応するソースコードファイル
+[Command/Jf.java](https://github.com/book000/MyMaid/blob/master/src/main/java/xyz/jaoafa/mymaid/Command/Jf.java)
