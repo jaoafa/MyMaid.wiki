@@ -9,3 +9,8 @@
 ![imgur](http://i.imgur.com/KycDcMk.png)  
 jao afaと発言します。  
 間に3秒置きます。
+
+## 権限
+|Player(Limited)|Player(Default)|Player(Regular)|Player(Admin)|Command Block|Console|RCon|
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|○|○|○|○|×|×|×|
