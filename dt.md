@@ -18,3 +18,6 @@
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |○|○|○|○|○(※)|○(※)|○(※)|
 ※: 引数1つでの使用(例:`/dt tomachi_city`)は出来ませんが、引数2つでの使用(例:`/dt mine_book000 tomachi_city`)は可能です。
+
+## 対応するソースコードファイル
+[Command/Dynmap_Teleporter.java](https://github.com/book000/MyMaid/blob/master/src/main/java/xyz/jaoafa/mymaid/Command/Dynmap_Teleporter.java)
