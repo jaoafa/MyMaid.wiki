@@ -20,5 +20,5 @@ afk状態の場合、自分のまわりに擬似的な火がつきます。
 
 ## 対応するソースコードファイル
 [Command/AFK.java](https://github.com/book000/MyMaid/blob/master/src/main/java/xyz/jaoafa/mymaid/Command/AFK.java)
-[EventHandler/OnPlayerMoveAFK.java](https://github.com/book000/MyMaid/blob/master/src/main/java/xyz/jaoafa/mymaid/EventHandler/OnPlayerMoveAFK.java)
-[MyMaid.java(318行目～355行目まで)](https://github.com/book000/MyMaid/blob/master/src/main/java/xyz/jaoafa/MyMaid/MyMaid.java#L355)
+[EventHandler/OnPlayerMoveAFK.java]  (https://github.com/book000/MyMaid/blob/master/src/main/java/xyz/jaoafa/mymaid/EventHandler/OnPlayerMoveAFK.java)
+[MyMaid.java(318行目～355行目まで)]  (https://github.com/book000/MyMaid/blob/master/src/main/java/xyz/jaoafa/MyMaid/MyMaid.java#L355)
