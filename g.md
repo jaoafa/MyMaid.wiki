@@ -15,7 +15,7 @@
 ## 権限
 |Player(Limited)|Player(Default)|Player(Regular)|Player(Admin)|Command Block|Console|RCon|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|○|○|○|○|×|×|×|
+|×|○|○|○|×|×|×|
 
 
 ## 対応するソースコードファイル
