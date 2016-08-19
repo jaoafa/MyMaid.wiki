@@ -1,5 +1,5 @@
 # dtコマンドとは
-「Dynmap Teleporter」という名````前がつけられている。  
+「Dynmap Teleporter」という名前がつけられている。  
 名前のとおり、Dynmapのマーカーにテレポートできる。
 
 ## 使用方法
