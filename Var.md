@@ -30,3 +30,9 @@ var1からvar2が減算され、var1に結果が代入される。
 varcmdコマンドでは、var textコマンドで定義した変数を利用してコマンドを実行する。
 コマンドは第一引数から記述し、定義された変数に限り置き換えがされる。  
 例として、変数「hoge」に「piyo」を設定した上で、`/varcmd /say $hoge`と実行すると、`/say piyo`と同等なコマンドとなる。
+
+## 権限
+|Command|Player(Limited)|Player(Default)|Player(Regular)|Player(Admin)|Command Block|Console|RCon|
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|/var|○|○|○|○|○|○|○|
+|/varcmd|○|○|○|○|○|○|○|
