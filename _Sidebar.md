@@ -36,6 +36,8 @@
 * [invload](https://github.com/book000/MyMaid/wiki/invload)
 * [var/varcmd](https://github.com/book000/MyMaid/wiki/Var)
 * [ded](https://github.com/book000/MyMaid/wiki/ded)
+* [dedmsg](https://github.com/book000/MyMaid/wiki/dedmsg)
+
 
 # 機能
 * [Overlap Account Checker](https://github.com/book000/MyMaid/wiki/OAC)
