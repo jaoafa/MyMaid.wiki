@@ -21,5 +21,5 @@ WorldEditで場所を指定したあとに、以下のコマンドを使用し�
 |×|×|○|○|×|×|×|
 
 ## 対応するソースコードファイル
-[Command/DedMsg.java](https://github.com/book000/MyMaid/blob/master/src/main/java/xyz/jaoafa/mymaid/Command/DedMsg.java)
+[Command/DedMsg.java](https://github.com/book000/MyMaid/blob/master/src/main/java/xyz/jaoafa/mymaid/Command/DedMsg.java)  
 [EventHandler/OnPlayerDeathEvent.java](https://github.com/book000/MyMaid/blob/master/src/main/java/xyz/jaoafa/mymaid/EventHandler/OnPlayerDeathEvent.java)
