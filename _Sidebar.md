@@ -35,6 +35,7 @@
 * [invsave](https://github.com/book000/MyMaid/wiki/invsave)
 * [invload](https://github.com/book000/MyMaid/wiki/invload)
 * [var/varcmd](https://github.com/book000/MyMaid/wiki/Var)
+* [.(ピリオド)](https://github.com/book000/MyMaid/wiki/dot)
 * [ded](https://github.com/book000/MyMaid/wiki/ded)
 * [dedmsg](https://github.com/book000/MyMaid/wiki/dedmsg)
 
