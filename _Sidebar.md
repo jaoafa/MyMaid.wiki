@@ -38,6 +38,7 @@
 * [.(ピリオド)](https://github.com/book000/MyMaid/wiki/dot)
 * [ded](https://github.com/book000/MyMaid/wiki/ded)
 * [dedmsg](https://github.com/book000/MyMaid/wiki/dedmsg)
+* [where](https://github.com/book000/MyMaid/wiki/where)
 
 
 # 機能
