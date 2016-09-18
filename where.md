@@ -11,9 +11,6 @@
 where単体の場合はその土地の名前、所有者が表示されます。  
 「設定しました。」と表示されれば成功です。
 
-## 機能としてのWhere Name
-スコアボードを用いてあなたが居る土地の名前、所有者が表示されます。
-
 ## 権限
 |Player(Limited)|Player(Default)|Player(Regular)|Player(Admin)|Command Block|Console|RCon|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
