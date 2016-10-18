@@ -39,6 +39,7 @@
 * [ded](https://github.com/book000/MyMaid/wiki/ded)
 * [dedmsg](https://github.com/book000/MyMaid/wiki/dedmsg)
 * [where](https://github.com/book000/MyMaid/wiki/where)
+* [quiz](https://github.com/book000/MyMaid/wiki/quiz)
 
 
 # 機能
