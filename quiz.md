@@ -16,4 +16,4 @@
 |×|○|○|○|○|○|○|
 
 ## 対応するソースコードファイル
-[Command/Quiz.java](https://github.com/book000/MyMaid/blob/master/src/main/java/xyz/jaoafa/mymaid/Command/Where.java)  
+[Command/Quiz.java](https://github.com/book000/MyMaid/blob/master/src/main/java/xyz/jaoafa/mymaid/Command/Quiz.java)  
