@@ -4,7 +4,7 @@
 
 ## 使用方法
 `/where`: 現在の場所の名前と所有者を表示します。  
-`/where add <LocName>`: WorldEditで選択した範囲xzと、y0から255に名前(LocName)と所有者(コマンド実行者)を設定します。  
+`/where add <LocName> [Description]`: WorldEditで選択した範囲xzと、y0から255に名前(LocName)と所有者(コマンド実行者)を設定します。  Descriptionを指定するとその土地の簡単な説明を設定できます。
 `/where delete <LocName>`: 場所(LocName)を削除します。削除は所有者本人のみとします。  
 
 ## 実行結果
